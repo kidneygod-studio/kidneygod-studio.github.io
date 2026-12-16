@@ -2635,6 +2635,30 @@
   },
   {
     "journal": "NEJM",
+    "date": "2023-12-01",
+    "topic": "糖尿病",
+    "zh": "Baricitinib 對新發第1型糖尿病患者 β 細胞功能的影響（BANDIT）",
+    "en": "Baricitinib and β-Cell Function in Patients with New-Onset Type 1 Diabetes",
+    "cite": "New England Journal of Medicine．2023年12月1日（2023;389(23):2140-2150）．DOI: 10.1056/NEJMoa2306691",
+    "url": "https://doi.org/10.1056/NEJMoa2306691",
+    "doi": "10.1056/NEJMoa2306691",
+    "q": "JAK 抑制劑 baricitinib 能否保存新診斷第1型糖尿病患者的 β 細胞功能？",
+    "f": "48 週時，混合餐耐受試驗的平均 C-peptide 中位數在 baricitinib 組為 0.65 nmol/L/min（IQR 0.31 至 0.82），安慰劑組為 0.43 nmol/L/min（IQR 0.13 至 0.63）（P = 0.001）。兩組糖化血色素相似，但 baricitinib 組的血糖變異係數較低（29.6% 對 33.8%）。",
+    "m": "Baricitinib 可能延緩新發第1型糖尿病的 β 細胞功能喪失，但仍需更大型、較長期的試驗確認臨床效益。",
+    "bg": "JAK 抑制劑可阻斷細胞激素訊號傳遞，已用於多種自體免疫疾病的疾病修飾治療。Baricitinib 是否能保存第1型糖尿病患者的 β 細胞功能，過去並不清楚。",
+    "me": "這是第 2 期、雙盲、隨機、安慰劑對照試驗，收錄診斷後 100 天內的第1型糖尿病患者，給予 baricitinib 4 mg 每日一次或安慰劑，為期 48 週。主要結果為第 48 週 2 小時混合餐耐受試驗 C-peptide 曲線下面積所得的平均 C-peptide 值。次要結果包括糖化血色素變化、每日胰島素劑量及連續血糖監測指標。",
+    "r": [
+      "共 91 位患者接受治療，其中 baricitinib 組 60 位、安慰劑組 31 位。",
+      "第 48 週混合餐刺激後平均 C-peptide 中位數，baricitinib 組為 0.65 nmol/L/min，安慰劑組為 0.43 nmol/L/min（P = 0.001）。",
+      "第 48 週平均每日胰島素劑量，baricitinib 組為 0.41 U/kg/day（95% CI 0.35 至 0.48），安慰劑組為 0.52 U/kg/day（95% CI 0.44 至 0.60）。",
+      "兩組糖化血色素相似；連續血糖監測的血糖變異係數平均值，baricitinib 組為 29.6%（95% CI 27.8 至 31.3），安慰劑組為 33.8%（95% CI 31.5 至 36.2）。",
+      "兩組不良事件的頻率與嚴重度相似，沒有嚴重不良事件被歸因於 baricitinib 或安慰劑。"
+    ],
+    "sig": "臨床意義：本研究顯示，在新發第1型糖尿病，以免疫調節延緩 β 細胞功能衰退具有可行性。對腎臟科與三高整合照護而言，保存內源性胰島素分泌可能有助於血糖穩定，並降低長期微血管併發症（包括糖尿病腎病變）的風險。不過，本試驗尚未證實對腎臟或其他長期臨床結果的影響，目前仍屬探索性證據。",
+    "lim": "局限性：這是樣本數有限的第 2 期試驗（91 人），且兩組人數不均（60 對 31）、治療期僅 48 週，因此無法評估長期安全性與臨床硬性結果。主要結果是替代指標（C-peptide），且糖化血色素並無差異，仍需更大型試驗驗證。"
+  },
+  {
+    "journal": "NEJM",
     "date": "2023-12",
     "topic": "心腎糖肝代謝症候群",
     "zh": "Semaglutide 對肥胖但無糖尿病者心血管結果的影響（SELECT）",
@@ -2654,6 +2678,30 @@
     "me": "多中心、雙盲、隨機、安慰劑對照、事件驅動之優效性試驗。收案45歲以上、已有心血管疾病、BMI≥27且無糖尿病病史者，以1:1隨機分配接受皮下semaglutide 2.4 mg每週一次或安慰劑。主要心血管終點為心血管死亡、非致死性心肌梗塞或非致死性中風之複合終點（首次事件時間分析）。",
     "sig": "臨床意義：SELECT第一次證明這類藥的心血管益處不必經過血糖，把適應範圍從糖尿病推向「肥胖合併心血管疾病」。對腎臟科而言，這打開了代謝與肥胖相關腎病變這條線的想像，後續FLOW才把終點直接放在腎臟上。",
     "lim": "局限性：收案限於已有心血管疾病且BMI≥27者，不能外推到一級預防；腎臟結果非主要終點；停藥率高達16.6%，真實世界的長期持續率可能更低。"
+  },
+  {
+    "journal": "THE LANCET",
+    "date": "2023-11-03",
+    "topic": "糖尿病",
+    "zh": "Zibotentan 合併 dapagliflozin 與單用 dapagliflozin 用於慢性腎臟病的比較（ZENITH-CKD）",
+    "en": "Zibotentan in combination with dapagliflozin compared with dapagliflozin in patients with chronic kidney disease (ZENITH-CKD): a multicentre, randomised, active-controlled, phase 2b, clinical trial",
+    "cite": "The Lancet．2023年11月3日（2023;402(10416):2004-2017）．DOI: 10.1016/S0140-6736(23)02230-4",
+    "url": "https://doi.org/10.1016/S0140-6736(23)02230-4",
+    "doi": "10.1016/S0140-6736(23)02230-4",
+    "q": "內皮素 A 受體拮抗劑 zibotentan 與 SGLT2 抑制劑 dapagliflozin 併用，是否能比單用 dapagliflozin 進一步降低慢性腎臟病患者的蛋白尿，且安全性如何？",
+    "f": "第 12 週時，相較於 dapagliflozin 加安慰劑，zibotentan 1.5 mg 加 dapagliflozin 的 UACR 差異為 -33.7%（90% CI -42.5 至 -23.5；p<0.0001），zibotentan 0.25 mg 加 dapagliflozin 為 -27.0%（90% CI -38.4 至 -13.6；p=0.0022）。體液滯留事件在高劑量組為 18%（33/179），低劑量組為 9%（8/91），單用 dapagliflozin 組為 8%（14/177）。",
+    "m": "在已接受建議治療的慢性腎臟病患者中，加上 zibotentan 可進一步降低蛋白尿，但需留意體液滯留風險。",
+    "bg": "在慢性腎臟病患者中，SGLT2 抑制劑與內皮素 A 受體拮抗劑都能降低蛋白尿並減緩 GFR 下降。本研究評估 zibotentan 與 dapagliflozin 併用的降蛋白尿療效與安全性。",
+    "me": "ZENITH-CKD 是在 18 個國家 170 個臨床診療地點進行的多中心、隨機、雙盲、活性藥物對照的第 2b 期試驗，納入 eGFR ≥20 mL/min/1.73 m² 且 UACR 150–5000 mg/g 的成人。參與者以 2:1:2 隨機分配至 zibotentan 1.5 mg 加 dapagliflozin 10 mg、zibotentan 0.25 mg 加 dapagliflozin 10 mg，或 dapagliflozin 10 mg 加安慰劑，治療 12 週，並在可耐受時併用 ACEI 或 ARB。主要終點為第 12 週 log 轉換 UACR 相對基線的變化；體液滯留為特別關注事件。",
+    "r": [
+      "主要分析共隨機分配 449 位參與者，其中 447 位接受治療（平均年齡 62.8 歲，女性 138 位 [31%]，平均 eGFR 46.7 mL/min/1.73 m²，UACR 中位數 565.5 mg/g）。",
+      "兩個 zibotentan 劑量組在整個治療期間的 UACR 都低於單用 dapagliflozin 組。",
+      "第 12 週時，相較於 dapagliflozin 加安慰劑，zibotentan 1.5 mg 加 dapagliflozin 的 UACR 差異為 -33.7%（90% CI -42.5 至 -23.5；p<0.0001）。",
+      "第 12 週時，zibotentan 0.25 mg 加 dapagliflozin 的 UACR 差異為 -27.0%（90% CI -38.4 至 -13.6；p=0.0022）。",
+      "體液滯留事件在 zibotentan 1.5 mg 加 dapagliflozin 組發生於 33 位（18%），0.25 mg 組為 8 位（9%），dapagliflozin 加安慰劑組為 14 位（8%）。"
+    ],
+    "sig": "臨床意義：對已使用 ACEI/ARB 與 SGLT2 抑制劑仍有明顯蛋白尿的慢性腎臟病患者，內皮素 A 受體拮抗劑可能成為額外的降蛋白尿選項。實務上使用時需密切監測體重、水腫與心衰竭徵象，特別是在高劑量時，並與血壓、血糖及電解質等三高整合照護一併評估。",
+    "lim": "局限性：這是為期 12 週的第 2b 期試驗，主要終點是蛋白尿這項替代指標，無法證明對腎功能惡化、腎衰竭或心血管事件等硬性結果的效益。參與者以白人為主（68%），長期安全性（尤其體液滯留）與族群代表性仍待更長期、更大型的試驗確認。"
   },
   {
     "journal": "NEJM",
@@ -4219,6 +4267,30 @@
     ],
     "sig": "臨床意義：血脂異常是三高整合照護與慢性腎臟病心血管風險管理中的重要一環。本研究提示，若要將血脂多基因分數用於風險分層，需要以多元族群資料建立，才能適用於不同族群的病人。但摘要並未提及亞洲或台灣族群的具體表現，也不涉及腎臟疾病，目前尚不能直接用於臨床決策。",
     "lim": "局限性：這是遺傳關聯的統合分析，主要貢獻在方法與資源層面，並未驗證以多基因分數進行風險分層是否改善臨床結果。摘要中非歐洲族群仍只約占 35 萬人，各族群的代表性與樣本量仍不均衡。"
+  },
+  {
+    "journal": "THE LANCET",
+    "date": "2021-11-16",
+    "topic": "心腎糖肝代謝症候群",
+    "zh": "每週一次 cagrilintide 用於過重與肥胖者體重管理的劑量探索試驗",
+    "en": "Once-weekly cagrilintide for weight management in people with overweight and obesity: a multicentre, randomised, double-blind, placebo-controlled and active-controlled, dose-finding phase 2 trial",
+    "cite": "The Lancet．2021年11月16日（2021;398(10317):2160-2172）．DOI: 10.1016/S0140-6736(21)01751-7",
+    "url": "https://doi.org/10.1016/S0140-6736(21)01751-7",
+    "doi": "10.1016/S0140-6736(21)01751-7",
+    "q": "長效 amylin 類似物 cagrilintide 對過重或肥胖者的體重減輕效果、安全性與耐受性如何，其劑量反應關係為何？",
+    "f": "依 trial product estimand，cagrilintide 0.3–4.5 mg 在第 26 週的體重減輕為 6.0%–10.8%（6.4–11.5 kg），安慰劑為 3.0%（3.3 kg）（p<0.001）。Cagrilintide 4.5 mg 的減重也優於 liraglutide 3.0 mg（10.8% 對 9.0%；估計治療差異 1.8%，p=0.03）。",
+    "m": "Cagrilintide 是具減重潛力的新機轉藥物，後續研究值得評估其單用或與其他藥物併用的角色。",
+    "bg": "天然 amylin 是胰臟分泌的荷爾蒙，可誘發飽足感。Cagrilintide 是正在研發中、用於體重管理的長效 amylin 類似物。本試驗旨在評估其劑量反應關係、安全性與耐受性。",
+    "me": "這是在 10 個國家 57 個研究中心進行的多中心、隨機、雙盲、安慰劑與活性藥物對照的第 2 期劑量探索試驗，納入無糖尿病、BMI ≥30 kg/m²，或 BMI ≥27 kg/m² 且合併高血壓或血脂異常的成人。參與者以 6:1 隨機分配至每週一次 cagrilintide（0.3、0.6、1.2、2.4 或 4.5 mg）、每日一次 liraglutide 3.0 mg 或安慰劑，治療 26 週。主要終點為第 26 週體重相對基線的變化百分比，分別以 trial product 與 treatment policy 兩種 estimand 分析。",
+    "r": [
+      "共 706 位參與者被隨機分配到 cagrilintide 0.3–4.5 mg（每劑量組 100–102 位），99 位分配到 liraglutide 3.0 mg，101 位分配到安慰劑。",
+      "所有劑量的 cagrilintide 減重（6.0%–10.8%）皆優於安慰劑（3.0%）（p<0.001），估計治療差異範圍為 3.0%–7.8%。",
+      "Cagrilintide 4.5 mg 的減重優於 liraglutide 3.0 mg（10.8% [11.5 kg] 對 9.0% [9.6 kg]；差異 1.8%，p=0.03）。",
+      "Treatment policy estimand 分析得到相似的減重結果。",
+      "最常見的不良事件為腸胃道症狀與注射部位反應；cagrilintide 組腸胃道不良事件為 41%–63%，安慰劑組為 32%，主要是噁心（20%–47% 對 18%）。永久停藥者有 73 位（10%），各組相似，多因不良事件（30 位，4%）。"
+    ],
+    "sig": "臨床意義：Cagrilintide 提供了不同於 GLP-1 受體促效劑的減重機轉，對過重或肥胖並合併高血壓或血脂異常的族群尤其值得注意。從腎臟科與三高整合照護的角度，體重下降有助於改善血壓、血糖與血脂，並可能減緩肥胖相關的腎臟負擔。然而本試驗納入的是無糖尿病者，且未提供腎臟結果，現階段仍不能直接應用於慢性腎臟病患者。",
+    "lim": "局限性：這是第 2 期、治療期僅 26 週的劑量探索試驗，無法評估長期減重維持、安全性與心腎臟硬性結果。與 liraglutide 的比較為不同活性藥物間未設盲，且該比較並非以統計檢定力設計的主要比較，結果需謹慎解讀；此外也未納入糖尿病患者。"
   },
   {
     "journal": "NEJM",
